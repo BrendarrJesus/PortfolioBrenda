@@ -291,3 +291,32 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* Botão de download do currículo */
+
+.btn-curriculo {
+    display: inline-block;
+    padding: 15px 24px;
+    margin-left: 12px;
+    border: 1px solid #765e46;
+    border-radius: 4px;
+    color: #765e46;
+    background-color: transparent;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-curriculo:hover {
+    background-color: #765e46;
+    color: #ffffff;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+    .btn-curriculo {
+        margin-left: 0;
+        margin-top: 12px;
+    }
+}
